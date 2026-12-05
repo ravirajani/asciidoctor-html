@@ -10,6 +10,8 @@ module Asciidoctor
         {
           name:,
           short_name:,
+          start_url: "./",
+          scope: "./",
           icons: %w[192x192 512x512].map do |sizes|
             {
               src: "#{FAVICON_PATH}/web-app-manifest-#{sizes}.png",
