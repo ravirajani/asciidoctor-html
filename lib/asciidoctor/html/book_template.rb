@@ -229,7 +229,8 @@ module Asciidoctor
               startup: {
                 typeset: false,
                 pageReady() {
-                  return MathJax.typesetPromise([document.getElementById('sidebar')]);
+                  sidebar = document.getElementById('sidebar');
+                  return sidebar && MathJax.typesetPromise([sidebar]);
                 }
               },
               tex: {

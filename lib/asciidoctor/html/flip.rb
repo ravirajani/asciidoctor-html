@@ -155,7 +155,7 @@ module Asciidoctor
             // MathJax needs displayed content to calculate auto line breaks.
             await MathJax.startup.promise;
             await MathJax.typesetPromise(typesetEls);
-            ADHT.nudgeMenuBtn();
+            ADHT.nudgeMenuBtn && ADHT.nudgeMenuBtn();
             page.classList.add('loaded');
 
             if(target == section && page.classList.contains('multi') || target == page) {
