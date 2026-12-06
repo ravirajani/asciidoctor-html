@@ -350,3 +350,8 @@
 
 - Apply role class before page loaded when set via query parameter.
 - Document viewmode query parameter.
+
+## [2.4.2] - 2026-12-06
+
+- Fix bug: single page site crashing.
+- Add relative scope rule to webmanifest.
