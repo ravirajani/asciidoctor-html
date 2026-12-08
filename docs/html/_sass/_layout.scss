@@ -96,6 +96,9 @@ html {
                 display: block;
             }
         }
+        &.loaded .fadein {
+            transition: opacity 500ms ease-in;
+        }
         .presentation-only:not([id]) { display: none !important; }
     }
     .fadein {
