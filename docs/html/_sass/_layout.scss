@@ -108,7 +108,6 @@ html {
     &.loaded {
         .fadein {
             opacity: 1;
-            transition: opacity 500ms ease-in;
         }
     }
     &.multi {
